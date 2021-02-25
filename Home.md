@@ -81,7 +81,7 @@ cp .env.local.example .env.local
 Then set each variable on `.env.local`:
 
 - `PRISMIC_API_TOKEN` should be the **Permanent access token** you just created
-- `PRISMIC_REPOSITORY_NAME` is the name of your repository (the one in the URL)
+- `NEXT_PUBLIC_PRISMIC_REPOSITORY_NAME` is the name of your repository (the one in the URL)
 - `PRISMIC_REPOSITORY_LOCALE` is the locale of your repository. Defaults to `en-us`
 - `PRISMIC_HOME_ID` is the Prismic ID for the index page
 
