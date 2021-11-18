@@ -34,7 +34,7 @@ From the repository page, create two new **custom types**:
 - `page` (repeatable)
 - `header` (single)
 
-Copy the JSON in [`types/page.json`](types/page.json) and `types/header.json`](types/header.json), then click on **JSON editor** and paste it there.
+Copy the JSON in [`types/page.json`](https://github.com/UseAllFive/next-prismic-base/blob/production/types/page.json) and [`types/header.json`](https://github.com/UseAllFive/next-prismic-base/blob/production/types/header.json), then click on **JSON editor** and paste it there.
 
 Save the types and continue.
 
